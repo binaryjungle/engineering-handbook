@@ -2,14 +2,14 @@
 
 <table>
 <tr>
-<td align="center"><a href="#literals"><b> Literals </b></a></td>
-<td align="center"><a href="#character-sets"><b> Character Sets </b></a></td>
-<td align="center"><a href="#repetitions"><b> Repetitions </b></a></td>
+<td align="center"><a href="#literals" style="font-size: 2rem;"><b> Literals </b></a></td>
+<td align="center"><a href="#character-sets" style="font-size: 2rem;"><b> Character Sets </b></a></td>
+<td align="center"><a href="#repetitions" style="font-size: 2rem;"><b> Repetitions </b></a></td>
 </tr>
 <tr>
-<td align="center"><a href="#grouping"><b> Grouping </b></a></td>
-<td align="center"><a href="#anchors"><b> Anchors </b></a></td>
-<td align="center"><a href="#assertions"><b> Assertions </b></a></td>
+<td align="center"><a href="#grouping" style="font-size: 2rem;"><b> Grouping </b></a></td>
+<td align="center"><a href="#anchors" style="font-size: 2rem;"><b> Anchors </b></a></td>
+<td align="center"><a href="#assertions" style="font-size: 2rem;"><b> Assertions </b></a></td>
 </tr>
 </table>
 
@@ -17,7 +17,7 @@
 ## Literals:
 <a href="#regex-handbook"><b> Top </b></a>
 
-Very basic FIND using a literal character.
+Very basic FIND using a literal character.   
 
 ```bash
 /apple/
@@ -38,7 +38,7 @@ Very basic FIND using a literal character.
 /a\tb/
 ```
 
-__Example:__
+***Example:***
 
 > this is **beg**, __fed__, **pen**.   
 > gap between **a    b** is called a tab.
@@ -55,7 +55,7 @@ __Example:__
 ```bash
 /[cf]an/
 ```
-__Example:__
+***Example:***
 
 > this is **can** or **fan**.
 
@@ -67,7 +67,7 @@ __Example:__
 ```bash
 /[^t]oy/
 ```
-__Example:__
+***Example:***
 
 > **boy** likes toy.
 
@@ -76,24 +76,24 @@ __Example:__
 - FIND single character using ranges than typing multiple literals.
 - A range can be provided using hyphenated (-) format, shorthand format or POSIX format.
 
-0-9  
-a-z   
-A-Z   
-\d (digits)   
-\w (digits, alphabets and underscore)   
-\s (spaces, tabs, newline, carriage return)   
-\D (NOT digits. SAME as ^\d or ^0-9)   
-\W (NOT digits, alphabets and underscore)   
-\S (NOT spaces, tabs, newline, carriage return)   
-[:digit:]   
-[:alpha:]   
-[:alnum:]   
+	0-9  
+	a-z   
+	A-Z   
+	\d (digits)   
+	\w (digits, alphabets and underscore)   
+	\s (spaces, tabs, newline, carriage return)   
+	\D (NOT digits. SAME as ^\d or ^0-9)   
+	\W (NOT digits, alphabets and underscore)   
+	\S (NOT spaces, tabs, newline, carriage return)   
+	[:digit:]   
+	[:alpha:]   
+	[:alnum:]   
 
 ```
 /bill_[0-9]/
 /bill_[0-9][0-9]/
 ```
-__Example:__
+***Example:***
 
 > this is **bill_1**.   
 > this is **bill_76**. 
@@ -110,7 +110,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /cars*/ - 0 or more
 /.*,/
 ```
-__Example:__
+***Example:***
 
 > this is **car**.   
 > this is **cars**.   
@@ -120,7 +120,7 @@ __Example:__
 /yes+/ - 1 or more
 /.+,/
 ```
-__Example:__
+***Example:***
 
 > this is **yes**.   
 > this is **yesssss**.   
@@ -130,7 +130,7 @@ __Example:__
 /fruits?/ - 0 or 1
 /ab?/
 ```
-__Example:__
+***Example:***
 
 > this is **fruit**.   
 > this is **fruits**.   
@@ -145,7 +145,7 @@ __Example:__
 /cars*/ - 0 or more
 /.*?,/
 ```
-__Example:__
+***Example:***
 
 > this is **car**.   
 > this is **cars**.   
@@ -155,7 +155,7 @@ __Example:__
 /yes+/ - 1 or more
 /.+?,/
 ```
-__Example:__
+***Example:***
 
 > this is **yes**.   
 > this is **yesssss**.   
@@ -165,7 +165,7 @@ __Example:__
 /fruits?/ - 0 or 1
 /ab??/
 ```
-__Example:__
+***Example:***
 
 > this is **fruit**.   
 > this is **fruits**.   
@@ -182,7 +182,7 @@ __Example:__
 ```
 /\d{15,16}/
 ```
-__Example:__
+***Example:***
 
 > visa (**1234567890123456**) and amex (**123456789012345**) are credeit card providers.
 
@@ -205,7 +205,7 @@ __Example:__
 /(?:lion)/
 
 ```
-__Example:__.   
+***Example:***.   
 
 > **plants** grow from seeds.   
 > **trees** also grow from seeds.   
@@ -232,7 +232,7 @@ __Example:__.
 /\bland\b/
 /\Bland\b/
 ```
-__Example:__   
+***Example:***   
 
 > **men** will be men.   
 > men will be **men**.   
@@ -256,7 +256,7 @@ __Example:__
 (?=\w+ pradesh)\w+ - lookahead placed left
 ```
 
-__Example:__   
+***Example:***   
 
 > **andhra** pradesh, **madhya** pradesh and **arunachal** pradesh are indian states.
 
@@ -267,7 +267,7 @@ __Example:__
 (?!\w+ pradesh)\w+ - lookahead placed left
 ```
 
-__Example:__   
+***Example:***   
 
 > andhra **pradesh**, madhya **pradesh** **and** arunachal **pradesh** **are** **indian** **states**.   
 
@@ -277,7 +277,7 @@ __Example:__
 /(?<=Mrs? )\b\w+\b/
 ```
 
-__Example:__   
+***Example:***   
 
 > Mr **Ram**, Mr **Babu**, Mrs **Selvi**, Ms Malar and Mrs **Madhu** are siblings.   
 
@@ -287,7 +287,7 @@ __Example:__
 /(?<!, )\b\w+\b/
 ```
 
-__Example:__   
+***Example:***   
 
 > **Kumar**, Ram; **Seth**, Raghu; **Babu**, Nirmal;   
 
@@ -299,7 +299,7 @@ Find duplicated word in single line:
 (\b\w+\b)(?=.*\1)
 ```
 
-__Example:__   
+***Example:***   
 
 > Ram was born January and joined this company on February.   
 > Raghu was born **January** and joined this company on January.   
@@ -311,7 +311,7 @@ Finding enclosed data:
 (?<=\<|"|').+(?=\>|"|')
 ```
 
-__Example:__   
+***Example:***   
 
 > Ram Kumar <**ram.kumar@nowhere.com**>   
 > Raghu Seth <**raghu.seth@nowhere.com**>   
@@ -326,7 +326,7 @@ Numbers in Dates:
 (?=\d{4}-\d{2}-\d{2})\d{4}
 ```
 
-__Example:__   
+***Example:***   
 
 > **2000**-01-01   
 
@@ -336,7 +336,7 @@ Password Validation:
 (?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[|~!@]).{8,}
 ```
 
-__Example:__   
+***Example:***   
 
 > **Re@dy2go**   
 
@@ -346,7 +346,7 @@ Finding Commented Lines:
 /^(?!\s*#).*$/
 ```
 
-__Example:__   
+***Example:***   
 
 > \#performing addition   
 > **a=b+c**   

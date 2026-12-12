@@ -149,7 +149,7 @@ FIND same characters being repeated as far as possible in the string or line.
 
 > this is **car**.   
 > this is **cars**.   
-> **mercury,** *venus,* **earth,** *mars,* **jupiter,** *saturn,*uranus and neptune are planets.
+> **mercury,** *venus,* **earth,** *mars,* **jupiter,** *saturn,* uranus and neptune are planets.
 
 ```
 /yes+/ - 1 or more
@@ -159,7 +159,7 @@ FIND same characters being repeated as far as possible in the string or line.
 
 > this is **yes**.   
 > this is **yesssss**.   
-> **mercury,** *venus,* **earth,** *mars,* **jupiter,** *saturn,*uranus and neptune are planets.
+> **mercury,** *venus,* **earth,** *mars,* **jupiter,** *saturn,* uranus and neptune are planets.
 
 ```
 /fruits?/ - 0 or 1
@@ -212,7 +212,7 @@ FIND same characters being repeated as far as possible in the string or line.
 > **<i>italics</i>** is a HTML tag.   
 > Ram, Mohan can be replaced with Mohan Ram using $2 $1.   
 > **1234567890123456** is a credit card.
-> lion lives in forest. **$1 eats** meat do not do anything
+> lion lives in forest. **$1** eats meat.
 
 ## Anchors:
 <a href="#regex-handbook"><b> Top </b></a>
@@ -291,9 +291,9 @@ FIND same characters being repeated as far as possible in the string or line.
 
 > **Kumar**, Ram; **Seth**, Raghu; **Babu**, Nirmal;   
 
-#### Assertion Examples
+#### Assertion Practical Examples
 
-Find duplicated word in single line:
+<ins>Find duplicated word in single line:</ins>
 
 ```
 (\b\w+\b)(?=.*\1)
@@ -304,7 +304,7 @@ Find duplicated word in single line:
 > Ram was born January and joined this company on February.   
 > Raghu was born **January** and joined this company on January.   
 
-Finding enclosed data:
+<ins>Finding enclosed data:</ins>
 
 ```
 (?<=\<).+(?=\>)
@@ -320,7 +320,7 @@ Finding enclosed data:
 > Raghu Seth "**raghu.seth@nowhere.com**"   
 > Nirmal Babu '**nirmal.babu@nowhere.com**'   
 
-Numbers in Dates:
+<ins>Numbers in Dates:</ins>
 
 ```
 (?=\d{4}-\d{2}-\d{2})\d{4}
@@ -330,7 +330,7 @@ Numbers in Dates:
 
 > **2000**-01-01   
 
-Password Validation:
+<ins>Password Validation:</ins>
 
 ```
 (?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[|~!@]).{8,}
@@ -340,7 +340,7 @@ Password Validation:
 
 > **Re@dy2go**   
 
-Finding Commented Lines:
+<ins>Finding Commented Lines:</ins>
 
 ```
 /^(?!\s*#).*$/
@@ -348,7 +348,7 @@ Finding Commented Lines:
 
 ***Example:***   
 
-> \#performing addition   
+>  \#performing addition   
 > **a=b+c**   
 > \#performing subtraction   
 > **a=b-c**   

@@ -149,7 +149,7 @@ FIND same characters being repeated as far as possible in the string or line.
 
 > this is **car**.   
 > this is **cars**.   
-> **mercury, ** __venus, __ **earth, ** __mars, __ **jupiter, **__saturn, __uranus and neptune are planets.
+> **mercury,** *venus,* **earth,** *mars,* **jupiter,** *saturn,*uranus and neptune are planets.
 
 ```
 /yes+/ - 1 or more
@@ -159,7 +159,7 @@ FIND same characters being repeated as far as possible in the string or line.
 
 > this is **yes**.   
 > this is **yesssss**.   
-> **mercury, ** __venus, __ **earth, ** __mars, __ **jupiter, **__saturn, __uranus and neptune are planets.
+> **mercury,** *venus,* **earth,** *mars,* **jupiter,** *saturn,*uranus and neptune are planets.
 
 ```
 /fruits?/ - 0 or 1

@@ -2,14 +2,14 @@
 
 <table>
 <tr>
-<td align="center"><a href="#literals" style="font-size: 25rem;"><b> Literals </b></a></td>
-<td align="center"><a href="#character-sets" style="font-size: 25rem;"><b> Character Sets </b></a></td>
-<td align="center"><a href="#repetitions" style="font-size: 25rem;"><b> Repetitions </b></a></td>
+<td align="center"><a href="#literals" style="font-size: 25em;"><b> Literals </b></a></td>
+<td align="center"><a href="#character-sets" style="font-size: 25em;"><b> Character Sets </b></a></td>
+<td align="center"><a href="#repetitions" style="font-size: 25em;"><b> Repetitions </b></a></td>
 </tr>
 <tr>
-<td align="center"><a href="#grouping" style="font-size: 25rem;"><b> Grouping </b></a></td>
-<td align="center"><a href="#anchors" style="font-size: 25rem;"><b> Anchors </b></a></td>
-<td align="center"><a href="#assertions" style="font-size: 25rem;"><b> Assertions </b></a></td>
+<td align="center"><a href="#grouping" style="font-size: 25em;"><b> Grouping </b></a></td>
+<td align="center"><a href="#anchors" style="font-size: 25em;"><b> Anchors </b></a></td>
+<td align="center"><a href="#assertions" style="font-size: 25em;"><b> Assertions </b></a></td>
 </tr>
 </table>
 

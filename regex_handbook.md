@@ -81,7 +81,7 @@ Very basic FIND using a literal character.
 
 #### Character Ranges:
 
-- FIND single character using ranges than typing multiple literals.
+- FIND single character using ranges than typing multiple literals.   
 - A range can be provided using hyphenated (-) format, shorthand format or POSIX format.
 
 	0-9  
@@ -277,7 +277,7 @@ FIND same characters being repeated as far as possible in the string or line.
 - ?<= Lookback for true condition.
 - ?<! Lookback for false condition.
 
-#### Lookahead True
+#### Lookahead True:
 
 <ins>*Code:*</ins>
 
@@ -290,7 +290,7 @@ FIND same characters being repeated as far as possible in the string or line.
 
 > **andhra** pradesh, **madhya** pradesh and **arunachal** pradesh are indian states.
 
-#### Lookahead False
+#### Lookahead False:
 
 <ins>*Code:*</ins>
 
@@ -303,7 +303,7 @@ FIND same characters being repeated as far as possible in the string or line.
 
 > andhra **pradesh**, madhya **pradesh** **and** arunachal **pradesh** **are** **indian** **states**.   
 
-#### Lookback True
+#### Lookback True:
 
 <ins>*Code:*</ins>
 
@@ -315,7 +315,7 @@ FIND same characters being repeated as far as possible in the string or line.
 
 > Mr **Ram**, Mr **Babu**, Mrs **Selvi**, Ms Malar and Mrs **Madhu** are siblings.   
 
-#### Lookback False
+#### Lookback False:
 
 <ins>*Code:*</ins>
 
@@ -327,7 +327,7 @@ FIND same characters being repeated as far as possible in the string or line.
 
 > **Kumar**, Ram; **Seth**, Raghu; **Babu**, Nirmal;   
 
-#### Assertion Practical Examples
+#### Assertion Practical Examples:
 
 <ins><b>Find duplicated word in single line:</b></ins>
 
@@ -398,3 +398,5 @@ FIND same characters being repeated as far as possible in the string or line.
 > **a=b+c**   
 > \#performing subtraction   
 > **a=b-c**   
+
+### ***Thank You*** ###

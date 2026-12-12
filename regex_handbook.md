@@ -399,4 +399,6 @@ FIND same characters being repeated as far as possible in the string or line.
 > \#performing subtraction   
 > **a=b-c**   
 
-### ***Thank You*** ###
+---
+
+### ***\*\*\* Thank You \*\*\* ###

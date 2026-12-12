@@ -14,9 +14,8 @@
 </table>
 
 
-
-<a id="literals"></a>
 ## Literals:
+<a href="#regex-handbook"><b> Top </b></a>
 
 Very basic FIND using a literal character.
 
@@ -46,7 +45,7 @@ __Example:__
 
 <a id="character-sets"></a>
 ## Character-Sets:
-###### [Top](#top)
+<a href="#regex-handbook"><b> Top </b></a>
 
 - Only ONE character will be FOUND.   
 - In below example, either c or f will be FOUND.   
@@ -101,7 +100,7 @@ __Example:__
 
 <a id="repetitions"></a>
 ## Repetitions:
-###### [Top](#top)
+<a href="#regex-handbook"><b> Top </b></a>
 
 #### Greedy (reaches till last possible match in the string/line):   
 
@@ -188,6 +187,7 @@ __Example:__
 > visa (**1234567890123456**) and amex (**123456789012345**) are credeit card providers.
 
 ## Grouping:
+<a href="#regex-handbook"><b> Top </b></a>
 
 - FIND the grouped words/expressions and captures them.
 - FOUND captures can also be used in further expressions.
@@ -215,6 +215,7 @@ __Example:__.
 > lion lives in forest. **$1 eats** meat do not do anything
 
 ## Anchors:
+<a href="#regex-handbook"><b> Top </b></a>
 
 - ^ beginning of string.
 - $ end of string.
@@ -241,6 +242,7 @@ __Example:__
 > nether**land** is called dutch.   
 
 ## Assertions:
+<a href="#regex-handbook"><b> Top </b></a>
 
 - ?= Lookahead for true condition.
 - ?! Lookahead for false condition.

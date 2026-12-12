@@ -403,9 +403,3 @@ FIND same characters being repeated as far as possible in the string or line.
 
 ### \*\*\* Thank You \*\*\* ###
 
-```mermaid
-graph TD
-  A[Start] --> B{Decision}
-  B -->|Yes| C[Finish]
-  B -->|No| D[Alternate]
-```

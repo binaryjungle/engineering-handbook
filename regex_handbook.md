@@ -38,7 +38,7 @@ Very basic FIND using a literal character.
 /a\tb/
 ```
 
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > this is **beg**, __fed__, **pen**.   
 > gap between **a    b** is called a tab.
@@ -55,7 +55,7 @@ Very basic FIND using a literal character.
 ```bash
 /[cf]an/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > this is **can** or **fan**.
 
@@ -67,7 +67,7 @@ Very basic FIND using a literal character.
 ```bash
 /[^t]oy/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > **boy** likes toy.
 
@@ -93,7 +93,7 @@ Very basic FIND using a literal character.
 /bill_[0-9]/
 /bill_[0-9][0-9]/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > this is **bill_1**.   
 > this is **bill_76**. 
@@ -110,7 +110,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /cars*/ - 0 or more
 /.*,/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > this is **car**.   
 > this is **cars**.   
@@ -120,7 +120,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /yes+/ - 1 or more
 /.+,/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > this is **yes**.   
 > this is **yesssss**.   
@@ -130,7 +130,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /fruits?/ - 0 or 1
 /ab?/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > this is **fruit**.   
 > this is **fruits**.   
@@ -145,7 +145,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /cars*/ - 0 or more
 /.*?,/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > this is **car**.   
 > this is **cars**.   
@@ -155,7 +155,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /yes+/ - 1 or more
 /.+?,/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > this is **yes**.   
 > this is **yesssss**.   
@@ -165,7 +165,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /fruits?/ - 0 or 1
 /ab??/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > this is **fruit**.   
 > this is **fruits**.   
@@ -182,7 +182,7 @@ FIND same characters being repeated as far as possible in the string or line.
 ```
 /\d{15,16}/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > visa (**1234567890123456**) and amex (**123456789012345**) are credeit card providers.
 
@@ -205,7 +205,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /(?:lion)/
 
 ```
-<ins>Example:</ins>.   
+<ins>*Example:*</ins>.   
 
 > **plants** grow from seeds.   
 > **trees** also grow from seeds.   
@@ -232,7 +232,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /\bland\b/
 /\Bland\b/
 ```
-<ins>Example:</ins>   
+<ins>*Example:*</ins>   
 
 > **men** will be men.   
 > men will be **men**.   
@@ -256,7 +256,7 @@ FIND same characters being repeated as far as possible in the string or line.
 (?=\w+ pradesh)\w+ - lookahead placed left
 ```
 
-<ins>Example:</ins>   
+<ins>*Example:*</ins>   
 
 > **andhra** pradesh, **madhya** pradesh and **arunachal** pradesh are indian states.
 
@@ -267,7 +267,7 @@ FIND same characters being repeated as far as possible in the string or line.
 (?!\w+ pradesh)\w+ - lookahead placed left
 ```
 
-<ins>Example:</ins>   
+<ins>*Example:*</ins>   
 
 > andhra **pradesh**, madhya **pradesh** **and** arunachal **pradesh** **are** **indian** **states**.   
 
@@ -277,7 +277,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /(?<=Mrs? )\b\w+\b/
 ```
 
-<ins>Example:</ins>   
+<ins>*Example:*</ins>   
 
 > Mr **Ram**, Mr **Babu**, Mrs **Selvi**, Ms Malar and Mrs **Madhu** are siblings.   
 
@@ -287,7 +287,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /(?<!, )\b\w+\b/
 ```
 
-<ins>Example:</ins>   
+<ins>*Example:*</ins>   
 
 > **Kumar**, Ram; **Seth**, Raghu; **Babu**, Nirmal;   
 
@@ -299,7 +299,7 @@ FIND same characters being repeated as far as possible in the string or line.
 (\b\w+\b)(?=.*\1)
 ```
 
-<ins>Example:</ins>   
+<ins>*Example:*</ins>   
 
 > Ram was born January and joined this company on February.   
 > Raghu was born **January** and joined this company on January.   
@@ -311,7 +311,7 @@ FIND same characters being repeated as far as possible in the string or line.
 (?<=\<|"|').+(?=\>|"|')
 ```
 
-<ins>Example:</ins>   
+<ins>*Example:*</ins>   
 
 > Ram Kumar <**ram.kumar@nowhere.com**>   
 > Raghu Seth <**raghu.seth@nowhere.com**>   
@@ -326,7 +326,7 @@ FIND same characters being repeated as far as possible in the string or line.
 (?=\d{4}-\d{2}-\d{2})\d{4}
 ```
 
-<ins>Example:</ins>   
+<ins>*Example:*</ins>   
 
 > **2000**-01-01   
 
@@ -336,7 +336,7 @@ FIND same characters being repeated as far as possible in the string or line.
 (?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[|~!@]).{8,}
 ```
 
-<ins>Example:</ins>   
+<ins>*Example:*</ins>   
 
 > **Re@dy2go**   
 
@@ -346,7 +346,7 @@ FIND same characters being repeated as far as possible in the string or line.
 /^(?!\s*#).*$/
 ```
 
-<ins>Example:</ins>   
+<ins>*Example:*</ins>   
 
 >  \#performing addition   
 > **a=b+c**   

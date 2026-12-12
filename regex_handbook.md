@@ -22,7 +22,7 @@ Very basic FIND using a literal character.
 ```bash
 /apple/
 ```
-<ins>Example:</ins>
+<ins>*Example:*</ins>
 
 > this is **apple**.
 

@@ -2,19 +2,25 @@
 
 <table>
 <tr>
-<td align="center"><a href="#literals"><b> Literals </b></a></td>
-<td align="center"><a href="#character-sets"><b> Character Sets </b></a></td>
-<td align="center"><a href="#repetitions"><b> Repetitions </b></a></td>
+<td align="center"><a href="#vim-modes"><b> Vim Modes </b></a></td>
+<td align="center"><a href="#file-handling"><b> File Handling </b></a></td>
+<td align="center"><a href="#navigation"><b> Navigation </b></a></td>
 </tr>
 <tr>
-<td align="center"><a href="#grouping"><b> Grouping </b></a></td>
-<td align="center"><a href="#anchors"><b> Anchors </b></a></td>
-<td align="center"><a href="#assertions"><b> Assertions </b></a></td>
+<td align="center"><a href="#edits"><b> Edits </b></a></td>
+<td align="center"><a href="#visual-selections"><b> Visual Selections </b></a></td>
+<td align="center"><a href="#find-and-replace"><b> Find and Replace </b></a></td>
+</tr>
+<tr>
+<td align="center"><a href="#registers-and-marks"><b> Registers and Marks </b></a></td>
+<td align="center"><a href="#windows-and-buffers"><b> Windows and Buffers </b></a></td>
+<td align="center"><a href="#customize"><b> Customize </b></a></td>
 </tr>
 </table>
 
 
 ## Vim Modes
+<a href="#vim-handbook"><b> Top </b></a>
 
 | **Mode** | **Keystroke** |
 | :--- | :--- |
@@ -23,6 +29,7 @@
 | Insert/Edit | i I o O a A |
 
 ## File Handling
+<a href="#vim-handbook"><b> Top </b></a>
 
 | **Mode** | **Keystroke** | **Description** |
 | :--- | :--- | :--- |
@@ -32,8 +39,15 @@
 | Normal | CTRL+g | Shows File Name |
 | Command | e file_name.txt | Opens the provided file name |
 | Command | e TAB | Cycles and shows available file name to open |
+| Terminal | vim file_name.txt +9 | opens the file and places cursor on line 9 |
+| Terminal | vim file_name.txt +/searchword | opens the file and searches for the word and stays at first output |
+| Terminal | vim file_name.txt +1,2d +%s/old/new/g +wq | perform vim open, deletes, replacement, save and quit in terminal itself |
+| Terminal | vim file1.zip | opens the zipped file using vim and lists other files in archive |
+| Normal | gf | open file names at any cursor position |
+| Normal | gF | open file names at any cursor position and navigates to provided line number file_name:17 will navigate to line 17 |
 
 ## Navigation
+<a href="#vim-handbook"><b> Top </b></a>
 
 ***Note***: 9 or n prefix means those man times navigation happens for the mentioned unit.
 
@@ -55,6 +69,7 @@
 | Normal | CTRL+b | Page | move cursor by 1 page backward |
 
 ## Edits
+<a href="#vim-handbook"><b> Top </b></a>
 
 | **Mode** | **Keystroke** | **Description** |
 | :--- | :--- | :--- |
@@ -85,6 +100,7 @@
 | Normal | X or 9X | (BACKSPACE) deletes the character before cursor position |
 
 ## Visual Selections
+<a href="#vim-handbook"><b> Top </b></a>
 
 | **Mode** | **Keystroke** | **Description** |
 | :--- | :--- | :--- |
@@ -95,7 +111,8 @@
 | Normal | I | inserts before the selection |
 | Normal | A | inserts after the selection |
 
-## Find Replace
+## Find and Replace
+<a href="#vim-handbook"><b> Top </b></a>
 
 | **Mode** | **Keystroke** | **Description** |
 | :--- | :--- | :--- |
@@ -112,6 +129,7 @@
 | Command | :%s/old/new/g | in whole file, replaces the old word with new word globally |
 
 ## Registers and Marks
+<a href="#vim-handbook"><b> Top </b></a>
 
 | **Mode** | **Keystroke** | **Description** |
 | :--- | :--- | :--- |
@@ -124,6 +142,7 @@
 | Normal | CTRL+i | moves to last navigated jumps in forward direction |
 
 ## Windows and Buffers
+<a href="#vim-handbook"><b> Top </b></a>
 
 | **Mode** | **Keystroke** | **Description** |
 | :--- | :--- | :--- |
@@ -139,37 +158,41 @@
 | Command | :b 9 | move to numbered buffer shown in ls comand |
 | Command | :e! | reloads same file after undo to last saved point |
 | Command | :r file1.txt OR :-1r file2.txt | paste content of provided file name into editing file |
+| Command | :r !ls | paste output of provided command after execution |
+| Terminal | vim -d file1 file2 | opens 2 files in diff mode |
+| Command | :diffsplit file2 | opens current file and file2 in diff mode and compares horizontally |
+| Command | :vert diffsplit file2 | opens current file and file2 in diff mode and compares vertically |
+| Normal | d+o | diff obtain from right file into left file |
+| Normal | d+p | diff put to right file from left file |
+| Command | :set diffopt OR :set dip | shows all diff options |
+| Command | :set dip+=vertical | set default diff view to vertical |
 
 ## Customize
+<a href="#vim-handbook"><b> Top </b></a>
 
 | **Mode** | **Keystroke** | **Description** |
 | :--- | :--- | :--- |
-| Command | :set number | shows line number on the left  |
-| Command | :set nonumber | hides line number on the left  |
+| Command | :set number | shows line number on the left |
+| Command | :set nonumber | hides line number on the left |
 | Command | :noremap <SPACE> <C-F> | remap CTRL+f to space |
-| Command | :noremap <TAB> )| remap sentance navigation from ) to TAB  |
-| Command | :abb _vrmail vaithyanathan.ramanathan@barclays.com | creates shortcut for long text and can be used during editing  |
+| Command | :noremap <TAB> )| remap sentance navigation from ) to TAB |
+| Command | :abb _vrmail vaithyanathan.ramanathan@barclays.com | creates shortcut for long text and can be used during editing |
 | Insert | _vrmail + SPACE | the defined text gets typed |
 | Insert | _vrmail(CTRL+v) | the abbreviated text gets typed |
 | Command | :! TERMINAL_COMMANDS ARGUMENTS | vim buffer hides briefly and mentioned command gets executed |
-| Command | :com! py ! python % | defined new command. first ! means overwrite other definitions if exists. second ! specifies command to be executed along with arguments. % means current file.|
+| Command | :com! py ! python % | defined new command. first ! means overwrite other definitions if exists. second ! specifies command to be executed along with arguments. % means current file. |
 | Command | :set ic | ignore case while searching any word |
 | Command | :set hls | highlight searched word |
 | Command | :set nohls | removes highlighting of searched word |
 | Command | :noh | removes highlighting of searched word |
 | Command | :set incsearch | search as you type and highlights the word |
 | Command | :set clipboard=unnamedplus | vim shares system clipboard and vice-versa |
-| Command | :syntax on | highlights syntax of editing file based on context or extension |
-| Command | :colorscheme delak/morning ||
-| Command |vim file_name.txt +9 ||
-| Command |vim file_name.txt +/searchword ||
-| Command |vim file_name.txt +/1,2d +%s/old/new/g +wq ||
-| Command vim -d file1 file2
-| Command :diffsplit file2
-| Command set diffopt [dip]
-| Command vert diffsplit file2
-| Command set dip+=vertical
+| Command | :syntax on | highlights syntax of editing file based on extension |
+| Command | :colorscheme SCHEME_NAME | switches highlight colors based on different color schemes |
+| Command | :colorscheme TAB | shows available color schemes in the server |
+
  
+---
 
-
+### \*\*\* Thank You \*\*\* ###
 

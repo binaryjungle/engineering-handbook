@@ -33,12 +33,12 @@
 
 | **Mode** | **Keystroke** | **Description** |
 | :--- | :--- | :--- |
-| Command | w | (SAVE) writes/saves changes to edited file name to disk |
-| Command | w new_filename.txt | (SAVE AS) writes/saves changes to new file name to disk |
-| Command | q | quit |
+| Command | :w | (SAVE) writes/saves changes to edited file name to disk |
+| Command | :w new_filename.txt | (SAVE AS) writes/saves changes to new file name to disk |
+| Command | :q | quit |
 | Normal | CTRL+g | Shows File Name |
-| Command | e file_name.txt | Opens the provided file name |
-| Command | e TAB | Cycles and shows available file name to open |
+| Command | :e file_name.txt | Opens the provided file name |
+| Command | :e TAB | Cycles and shows available file name to open |
 | Terminal | vim file_name.txt +9 | opens the file and places cursor on line 9 |
 | Terminal | vim file_name.txt +/searchword | opens the file and searches for the word and stays at first output |
 | Terminal | vim file_name.txt +1,2d +%s/old/new/g +wq | perform vim open, deletes, replacement, save and quit in terminal itself |

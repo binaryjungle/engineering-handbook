@@ -176,7 +176,7 @@
 | Command | :set nonumber | hides line number on the left |
 | Command | :noremap <SPACE> <C-F> | remap CTRL+f to space |
 | Command | :noremap <TAB> )| remap sentance navigation from ) to TAB |
-| Command | :abb _vrmail vaithyanathan.ramanathan@barclays.com | creates shortcut for long text and can be used during editing |
+| Command | :abb _vrmail `vaithyanathan.ramanathan@barclays.com` | creates shortcut for long text and can be used during editing |
 | Insert | _vrmail + SPACE | the defined text gets typed |
 | Insert | _vrmail(CTRL+v) | the abbreviated text gets typed |
 | Command | :! TERMINAL_COMMANDS ARGUMENTS | vim buffer hides briefly and mentioned command gets executed |
